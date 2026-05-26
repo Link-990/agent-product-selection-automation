@@ -1,0 +1,699 @@
+[
+  {
+    "id": "C001",
+    "track": "家居收纳",
+    "category": "桌面收纳",
+    "product_name": "免打孔可折叠桌面收纳盒",
+    "growth_rate": 42,
+    "search_heat": 15420,
+    "online_products": 5200,
+    "supply_demand_ratio": 1.57,
+    "keywords": [
+      "免打孔",
+      "租房",
+      "桌面收纳"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C001"
+  },
+  {
+    "id": "C002",
+    "track": "宠物用品",
+    "category": "猫抓板",
+    "product_name": "立式耐磨不掉屑猫抓板",
+    "growth_rate": 37,
+    "search_heat": 18200,
+    "online_products": 7300,
+    "supply_demand_ratio": 1.32,
+    "keywords": [
+      "不掉屑",
+      "立式猫抓板",
+      "养宠"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C002"
+  },
+  {
+    "id": "C003",
+    "track": "厨房工具",
+    "category": "厨房收纳",
+    "product_name": "壁挂式免打孔锅盖架",
+    "growth_rate": 39,
+    "search_heat": 12600,
+    "online_products": 4800,
+    "supply_demand_ratio": 1.39,
+    "keywords": [
+      "厨房收纳",
+      "锅盖架",
+      "免打孔"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C003"
+  },
+  {
+    "id": "C004",
+    "track": "办公学习",
+    "category": "桌面配件",
+    "product_name": "可折叠书本阅读架",
+    "growth_rate": 33,
+    "search_heat": 11500,
+    "online_products": 6100,
+    "supply_demand_ratio": 1.0,
+    "keywords": [
+      "阅读架",
+      "学生党",
+      "桌面"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C004"
+  },
+  {
+    "id": "C005",
+    "track": "家居收纳",
+    "category": "衣柜收纳",
+    "product_name": "分层抽屉式衣柜整理盒",
+    "growth_rate": 46,
+    "search_heat": 22300,
+    "online_products": 7900,
+    "supply_demand_ratio": 1.5,
+    "keywords": [
+      "衣柜整理",
+      "抽屉式",
+      "租房"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C005"
+  },
+  {
+    "id": "C006",
+    "track": "宠物用品",
+    "category": "猫砂配件",
+    "product_name": "半封闭防带砂猫砂盆垫",
+    "growth_rate": 41,
+    "search_heat": 14900,
+    "online_products": 8200,
+    "supply_demand_ratio": 0.96,
+    "keywords": [
+      "防带砂",
+      "猫砂垫",
+      "养宠"
+    ],
+    "risk": "high",
+    "detail_path": "/detail?id=C006"
+  },
+  {
+    "id": "C007",
+    "track": "厨房工具",
+    "category": "厨房小工具",
+    "product_name": "多功能冰箱侧挂收纳架",
+    "growth_rate": 44,
+    "search_heat": 16800,
+    "online_products": 6900,
+    "supply_demand_ratio": 1.29,
+    "keywords": [
+      "冰箱收纳",
+      "厨房",
+      "节省空间"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C007"
+  },
+  {
+    "id": "C008",
+    "track": "办公学习",
+    "category": "收纳配件",
+    "product_name": "桌下隐藏式抽屉盒",
+    "growth_rate": 38,
+    "search_heat": 14100,
+    "online_products": 5700,
+    "supply_demand_ratio": 1.31,
+    "keywords": [
+      "桌下抽屉",
+      "办公",
+      "宿舍"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C008"
+  },
+  {
+    "id": "C009",
+    "track": "家居收纳",
+    "category": "浴室收纳",
+    "product_name": "免打孔浴室吹风机架",
+    "growth_rate": 36,
+    "search_heat": 13400,
+    "online_products": 4500,
+    "supply_demand_ratio": 1.58,
+    "keywords": [
+      "浴室收纳",
+      "吹风机架",
+      "免打孔"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C009"
+  },
+  {
+    "id": "C010",
+    "track": "宠物用品",
+    "category": "喂食工具",
+    "product_name": "自动回流饮水机滤芯套装",
+    "growth_rate": 48,
+    "search_heat": 25100,
+    "online_products": 9100,
+    "supply_demand_ratio": 1.46,
+    "keywords": [
+      "猫饮水机",
+      "滤芯",
+      "宠物健康"
+    ],
+    "risk": "high",
+    "detail_path": "/detail?id=C010"
+  },
+  {
+    "id": "C011",
+    "track": "厨房工具",
+    "category": "调味收纳",
+    "product_name": "旋转式调料置物架",
+    "growth_rate": 40,
+    "search_heat": 17100,
+    "online_products": 6400,
+    "supply_demand_ratio": 1.42,
+    "keywords": [
+      "调料架",
+      "厨房",
+      "旋转"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C011"
+  },
+  {
+    "id": "C012",
+    "track": "办公学习",
+    "category": "学习工具",
+    "product_name": "可擦写周计划磁吸板",
+    "growth_rate": 35,
+    "search_heat": 12300,
+    "online_products": 3300,
+    "supply_demand_ratio": 1.98,
+    "keywords": [
+      "周计划",
+      "磁吸板",
+      "学习"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C012"
+  },
+  {
+    "id": "C013",
+    "track": "家居收纳",
+    "category": "门后收纳",
+    "product_name": "门后多层挂袋收纳",
+    "growth_rate": 43,
+    "search_heat": 16200,
+    "online_products": 4700,
+    "supply_demand_ratio": 1.83,
+    "keywords": [
+      "门后收纳",
+      "宿舍",
+      "挂袋"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C013"
+  },
+  {
+    "id": "C014",
+    "track": "宠物用品",
+    "category": "宠物清洁",
+    "product_name": "便携除毛滚筒补充装",
+    "growth_rate": 34,
+    "search_heat": 13200,
+    "online_products": 5100,
+    "supply_demand_ratio": 1.37,
+    "keywords": [
+      "除毛滚筒",
+      "养宠",
+      "沙发清洁"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C014"
+  },
+  {
+    "id": "C015",
+    "track": "厨房工具",
+    "category": "保鲜工具",
+    "product_name": "冰箱食材日期标记夹",
+    "growth_rate": 38,
+    "search_heat": 12880,
+    "online_products": 2900,
+    "supply_demand_ratio": 2.35,
+    "keywords": [
+      "冰箱整理",
+      "日期夹",
+      "家庭"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C015"
+  },
+  {
+    "id": "C016",
+    "track": "家居收纳",
+    "category": "床底收纳",
+    "product_name": "床底带轮加厚收纳箱",
+    "growth_rate": 40,
+    "search_heat": 14800,
+    "online_products": 6200,
+    "supply_demand_ratio": 1.27,
+    "keywords": [
+      "床底收纳",
+      "带轮",
+      "租房"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C016"
+  },
+  {
+    "id": "C017",
+    "track": "家居收纳",
+    "category": "衣物收纳",
+    "product_name": "真空压缩袋套装（含电泵）",
+    "growth_rate": 45,
+    "search_heat": 20300,
+    "online_products": 7800,
+    "supply_demand_ratio": 1.38,
+    "keywords": [
+      "压缩袋",
+      "换季",
+      "电泵"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C017"
+  },
+  {
+    "id": "C018",
+    "track": "家居收纳",
+    "category": "杂物收纳",
+    "product_name": "可折叠布艺收纳凳",
+    "growth_rate": 32,
+    "search_heat": 10800,
+    "online_products": 5500,
+    "supply_demand_ratio": 1.04,
+    "keywords": [
+      "收纳凳",
+      "布艺",
+      "折叠"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C018"
+  },
+  {
+    "id": "C019",
+    "track": "家居收纳",
+    "category": "鞋类收纳",
+    "product_name": "壁挂式免打孔拖鞋架",
+    "growth_rate": 37,
+    "search_heat": 11900,
+    "online_products": 3800,
+    "supply_demand_ratio": 1.66,
+    "keywords": [
+      "拖鞋架",
+      "壁挂",
+      "免打孔"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C019"
+  },
+  {
+    "id": "C020",
+    "track": "家居收纳",
+    "category": "厨房收纳",
+    "product_name": "冰箱侧壁磁吸收纳架",
+    "growth_rate": 47,
+    "search_heat": 18900,
+    "online_products": 7100,
+    "supply_demand_ratio": 1.41,
+    "keywords": [
+      "冰箱收纳",
+      "磁吸",
+      "厨房"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C020"
+  },
+  {
+    "id": "C021",
+    "track": "家居收纳",
+    "category": "墙面收纳",
+    "product_name": "免钉无痕挂钩组合装",
+    "growth_rate": 35,
+    "search_heat": 15600,
+    "online_products": 9200,
+    "supply_demand_ratio": 0.9,
+    "keywords": [
+      "挂钩",
+      "无痕",
+      "免钉"
+    ],
+    "risk": "high",
+    "detail_path": "/detail?id=C021"
+  },
+  {
+    "id": "C022",
+    "track": "家居收纳",
+    "category": "水槽收纳",
+    "product_name": "水槽下可伸缩双层置物架",
+    "growth_rate": 39,
+    "search_heat": 17200,
+    "online_products": 5300,
+    "supply_demand_ratio": 1.72,
+    "keywords": [
+      "水槽收纳",
+      "伸缩",
+      "厨房"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C022"
+  },
+  {
+    "id": "C023",
+    "track": "宠物用品",
+    "category": "出行用品",
+    "product_name": "宠物外出随行饮水杯",
+    "growth_rate": 42,
+    "search_heat": 16100,
+    "online_products": 6500,
+    "supply_demand_ratio": 1.31,
+    "keywords": [
+      "宠物水杯",
+      "外出",
+      "遛狗"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C023"
+  },
+  {
+    "id": "C024",
+    "track": "宠物用品",
+    "category": "猫咪玩具",
+    "product_name": "猫咪蹭痒墙角按摩器",
+    "growth_rate": 38,
+    "search_heat": 13700,
+    "online_products": 4200,
+    "supply_demand_ratio": 1.73,
+    "keywords": [
+      "猫咪蹭痒",
+      "墙角",
+      "按摩"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C024"
+  },
+  {
+    "id": "C025",
+    "track": "宠物用品",
+    "category": "出行用品",
+    "product_name": "宠物可折叠便携航空箱",
+    "growth_rate": 31,
+    "search_heat": 12500,
+    "online_products": 8700,
+    "supply_demand_ratio": 0.76,
+    "keywords": [
+      "航空箱",
+      "便携",
+      "宠物外出"
+    ],
+    "risk": "high",
+    "detail_path": "/detail?id=C025"
+  },
+  {
+    "id": "C026",
+    "track": "宠物用品",
+    "category": "狗狗玩具",
+    "product_name": "狗狗磨牙耐咬玩具套装",
+    "growth_rate": 36,
+    "search_heat": 15200,
+    "online_products": 7600,
+    "supply_demand_ratio": 1.06,
+    "keywords": [
+      "磨牙",
+      "耐咬",
+      "狗狗玩具"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C026"
+  },
+  {
+    "id": "C027",
+    "track": "宠物用品",
+    "category": "清洁用品",
+    "product_name": "宠物尿垫除臭喷雾",
+    "growth_rate": 44,
+    "search_heat": 19800,
+    "online_products": 8100,
+    "supply_demand_ratio": 1.3,
+    "keywords": [
+      "除臭",
+      "尿垫",
+      "宠物清洁"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C027"
+  },
+  {
+    "id": "C028",
+    "track": "宠物用品",
+    "category": "猫咪用品",
+    "product_name": "猫咪吊床吸盘式晒太阳窝",
+    "growth_rate": 49,
+    "search_heat": 23200,
+    "online_products": 7400,
+    "supply_demand_ratio": 1.66,
+    "keywords": [
+      "猫咪吊床",
+      "晒太阳",
+      "吸盘"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C028"
+  },
+  {
+    "id": "C029",
+    "track": "宠物用品",
+    "category": "喂食工具",
+    "product_name": "宠物智能定时喂食器（小型）",
+    "growth_rate": 41,
+    "search_heat": 18500,
+    "online_products": 9500,
+    "supply_demand_ratio": 1.03,
+    "keywords": [
+      "喂食器",
+      "定时",
+      "智能宠物"
+    ],
+    "risk": "high",
+    "detail_path": "/detail?id=C029"
+  },
+  {
+    "id": "C030",
+    "track": "厨房工具",
+    "category": "厨房安全",
+    "product_name": "硅胶防烫锅耳夹",
+    "growth_rate": 36,
+    "search_heat": 13100,
+    "online_products": 4900,
+    "supply_demand_ratio": 1.42,
+    "keywords": [
+      "防烫",
+      "锅耳夹",
+      "厨房"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C030"
+  },
+  {
+    "id": "C031",
+    "track": "厨房工具",
+    "category": "水龙头配件",
+    "product_name": "水龙头延长防溅器",
+    "growth_rate": 33,
+    "search_heat": 11200,
+    "online_products": 3600,
+    "supply_demand_ratio": 1.65,
+    "keywords": [
+      "防溅",
+      "水龙头",
+      "厨房"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C031"
+  },
+  {
+    "id": "C032",
+    "track": "厨房工具",
+    "category": "案板配件",
+    "product_name": "切菜案板防滑垫",
+    "growth_rate": 38,
+    "search_heat": 14500,
+    "online_products": 5800,
+    "supply_demand_ratio": 1.33,
+    "keywords": [
+      "防滑",
+      "案板",
+      "厨房"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C032"
+  },
+  {
+    "id": "C033",
+    "track": "厨房工具",
+    "category": "微波炉配件",
+    "product_name": "微波炉加热防溅盖",
+    "growth_rate": 35,
+    "search_heat": 12400,
+    "online_products": 3100,
+    "supply_demand_ratio": 2.12,
+    "keywords": [
+      "微波炉",
+      "防溅",
+      "加热盖"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C033"
+  },
+  {
+    "id": "C034",
+    "track": "厨房工具",
+    "category": "沥水工具",
+    "product_name": "可折叠沥水篮三件套",
+    "growth_rate": 43,
+    "search_heat": 17600,
+    "online_products": 7200,
+    "supply_demand_ratio": 1.3,
+    "keywords": [
+      "沥水篮",
+      "折叠",
+      "厨房收纳"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C034"
+  },
+  {
+    "id": "C035",
+    "track": "厨房工具",
+    "category": "取碗工具",
+    "product_name": "不锈钢防烫取碗夹",
+    "growth_rate": 29,
+    "search_heat": 10300,
+    "online_products": 4400,
+    "supply_demand_ratio": 1.24,
+    "keywords": [
+      "取碗",
+      "防烫",
+      "蒸锅"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C035"
+  },
+  {
+    "id": "C036",
+    "track": "厨房工具",
+    "category": "调味工具",
+    "product_name": "定量按压式油壶调味瓶",
+    "growth_rate": 37,
+    "search_heat": 16300,
+    "online_products": 8400,
+    "supply_demand_ratio": 1.03,
+    "keywords": [
+      "油壶",
+      "按压",
+      "定量"
+    ],
+    "risk": "high",
+    "detail_path": "/detail?id=C036"
+  },
+  {
+    "id": "C037",
+    "track": "办公学习",
+    "category": "笔记本配件",
+    "product_name": "多角度折叠笔记本支架",
+    "growth_rate": 41,
+    "search_heat": 17800,
+    "online_products": 6700,
+    "supply_demand_ratio": 1.41,
+    "keywords": [
+      "笔记本支架",
+      "折叠",
+      "办公"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C037"
+  },
+  {
+    "id": "C038",
+    "track": "办公学习",
+    "category": "线材收纳",
+    "product_name": "桌面数据线磁吸收纳扣",
+    "growth_rate": 34,
+    "search_heat": 12700,
+    "online_products": 3900,
+    "supply_demand_ratio": 1.73,
+    "keywords": [
+      "数据线",
+      "收纳",
+      "磁吸"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C038"
+  },
+  {
+    "id": "C039",
+    "track": "办公学习",
+    "category": "照明工具",
+    "product_name": "可调光迷你LED护眼台灯",
+    "growth_rate": 39,
+    "search_heat": 15200,
+    "online_products": 7500,
+    "supply_demand_ratio": 1.07,
+    "keywords": [
+      "台灯",
+      "护眼",
+      "LED"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C039"
+  },
+  {
+    "id": "C040",
+    "track": "办公学习",
+    "category": "桌面收纳",
+    "product_name": "书本文具挂墙收纳挂袋",
+    "growth_rate": 36,
+    "search_heat": 13800,
+    "online_products": 5200,
+    "supply_demand_ratio": 1.41,
+    "keywords": [
+      "挂袋",
+      "书桌收纳",
+      "学生"
+    ],
+    "risk": "low",
+    "detail_path": "/detail?id=C040"
+  },
+  {
+    "id": "C041",
+    "track": "办公学习",
+    "category": "学习辅助",
+    "product_name": "降噪睡眠耳塞学习套装",
+    "growth_rate": 42,
+    "search_heat": 19300,
+    "online_products": 8900,
+    "supply_demand_ratio": 1.15,
+    "keywords": [
+      "耳塞",
+      "降噪",
+      "学习"
+    ],
+    "risk": "mid",
+    "detail_path": "/detail?id=C041"
+  }
+]
